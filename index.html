@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!--
+  index.html
+  Job Application Form
+  Author: Madan Pardhe
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Form heading -->
+  <header>
+    <h1>Job Application Form</h1>
+  </header>
+
+  <!-- Main form -->
+  <main>
+    <form 
+      action="https://postman-echo.com/post" 
+      method="post"
+      id="job-application-form">
+
+      <!-- Full Name (text input) -->
+      <div class="form-group">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+      </div>
+
+      <!-- Email (email input) -->
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <!-- Job Position (select dropdown) -->
+      <div class="form-group">
+        <label for="position">Job Position:</label>
+        <select id="position" name="position" required>
+          <option value="">--Select Position--</option>
+          <option value="developer">Developer</option>
+          <option value="designer">Designer</option>
+          <option value="manager">Manager</option>
+          <option value="tester">Tester</option>
+        </select>
+      </div>
+
+      <!-- Work Experience (textarea) -->
+      <div class="form-group">
+        <label for="experience">Work Experience:</label>
+        <textarea id="experience" name="experience" rows="4" placeholder="Briefly describe your work experience" required></textarea>
+      </div>
+
+      <!-- Terms Agreement (checkbox) -->
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the terms and conditions</label>
+      </div>
+
+      <!-- Submit and Reset buttons -->
+      <div class="form-buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+
+    </form>
+  </main>
+
+</body>
+</html>
